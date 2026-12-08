@@ -1,6 +1,6 @@
 # Poke’Catch 口袋工坊
 
-支持手机触控与电脑窗口的中文本地存档数值工具。当前版本 **0.5.0**，由 [yuezhihuohua](https://github.com/yuezhihuohua) 维护，独立于[配队助手](https://github.com/yuezhihuohua/pokecatch-helper-zh-cn)。
+支持手机触控与电脑窗口的中文本地存档数值工具。当前版本 **0.5.0**，分支于 [yuezhihuohua](https://github.com/yuezhihuohua) 维护，感谢开源，如果认为不合适我会删掉。
 
 它修改当前游戏站点的本地存档数值，不是云端账号管理工具。
 
